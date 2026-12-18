@@ -4,13 +4,13 @@
 // (These settings are not secret. Your security rules protect the data.)
 
 export const firebaseConfig = {
-  apiKey: "AIzaSyBjBl-bZqJMBqMfguiN66BpgCyCJpY6QFw",
-  authDomain: "lost-and-found-503d2.firebaseapp.com",
-  projectId: "lost-and-found-503d2",
+  apiKey: "AIzaSyAi-Z3dRpCHhPlt7xMyS3iSz1Fa49OWG9Y",
+  authDomain: "find-and-lost-deepika.firebaseapp.com",
+  projectId: "find-and-lost-deepika",
   storageBucket: "find-and-lost-deepika.firebasestorage.app",
-  messagingSenderId: "1054779280997",
-  appId: "1:1054779280997:web:9a28a6b9691879266c408c",
-  measurementId: "G-8908JZRRTV"
+  messagingSenderId: "125711196670",
+  appId: "1:125711196670:web:9678314556668d475120af",
+  measurementId: "G-KQ0962YK3"
 };
 
 // ===== STEP 6 (EXTRA): SWITCH ON AI PHOTO MATCHING =====
