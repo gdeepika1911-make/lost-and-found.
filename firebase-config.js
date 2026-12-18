@@ -7,7 +7,7 @@ export const firebaseConfig = {
   apiKey: "AIzaSyBjBl-bZqJMBqMfguiN66BpgCyCJpY6QFw",
   authDomain: "lost-and-found-503d2.firebaseapp.com",
   projectId: "lost-and-found-503d2",
-  storageBucket: "lost-and-found-503d2.firebasestorage.app",
+  storageBucket: "find-and-lost-deepika.firebasestorage.app",
   messagingSenderId: "1054779280997",
   appId: "1:1054779280997:web:9a28a6b9691879266c408c",
   measurementId: "G-8908JZRRTV"
